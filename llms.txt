@@ -1,0 +1,35 @@
+# Gympl v Litomyšli
+
+> Neoficiální stránka o Gymnáziu Aloise Jiráska v Litomyšli (gympl Litomyšl) pro zájemce o studium a jejich rodiče. Oficiální web školy je https://www.glit.cz/. Škola sídlí na adrese T. G. Masaryka 590, Litomyšl, a má čtyřleté i osmileté studium.
+
+## Co na stránce je
+
+- Hra: kde přistály tři balónky s hodinkami s GPS, které pustil třináctiletý Dan z litomyšlského gymplu. Přistály v lese u Zlína, 118 km od Litomyšle, a letěly něco přes dvě hodiny. Dan se v odhadu spletl o 88 km, umělá inteligence o 107 km. Ze čtyř letů byl dvakrát blíž Dan a dvakrát AI.
+- Dva školní projekty ze sekundy (sedmá třída osmiletého gymplu): film Balónky s GPS a film Tisíc let Litomyšle ve 3D.
+- Po deváté třídě začíná úplně nová třída. V září 2026 odjela hned druhý den školy na třídenní seznamovací kurz.
+- Život ve škole: na Charity Day vybrali studenti v roce 2025 za jeden den 306 322 Kč na stacionář pro dospělé s handicapem. V letech 2024, 2025 i 2026 prohráli učitelé ve volejbale s vítězem vánočního turnaje.
+- Cesty: v září 2026 ušlo 23 studentů a dvě učitelky za tři dny 56 km přes Jeseníky. Na výměnu na Tchaj-wan jelo od roku 2009 do podzimu 2026 celkem 82 studentů.
+- Planetky: po třech studentech, kteří v roce 2009 dostali s robotem na soutěži Intel ISEF první cenu za týmový projekt z elektrotechniky a strojírenství, se jmenují planetky 25613 Bubenicek, 25614 Jankral a 25615 Votroubek. Čtvrtá, 28276 Filipnaiser, nese jméno studenta, který na Intel ISEF v roce 2011 získal druhou cenu v informatice.
+- Věda: čtyři studenti z jedné třídy se v roce 2026 dostali do národního finále vědecké soutěže AMAVET. V letech 2006 až 2026 se každý rok aspoň jedna práce umístila v celostátním kole středoškolské odborné činnosti.
+- Umělá inteligence: v pokynech k ročníkové práci má škola napsáno „používat, ne zneužívat AI“.
+- Náročnost: tempo je rychlejší než na základní škole. První ročník dokončilo ve školních letech 2023/24 až 2025/26 celkem 179 primánů a prváků a prospěli všichni.
+- Pro rodiče: 159 ze 167 absolventů z let 2024 až 2026, u kterých škola uvádí, kam šli, přijali na vysokou školu, z toho 17 na lékařské fakulty. Na čtyřleté i na osmileté studium berou po 30 lidech. V roce 2026 se hlásilo 107 deváťáků a 83 páťáků. Na školu, kterou měli na přihlášce výš, se jich dostalo 54 a 31, o místa tak nakonec soutěžilo 53 deváťáků a 52 páťáků. Poslední přijatý deváťák měl 85 bodů ze 135, páťák 52 ze 130.
+- Termíny pro uchazeče: den otevřených dveří 20. ledna 2027, přihlášky od 1. do 22. února 2027, přijímačky po 9. třídě 12. a 13. dubna 2027 a po 5. třídě 14. a 15. dubna 2027. Aktuální termíny jsou vždy na https://www.glit.cz/pro-uchazece/
+- Kontakt školy: 461 615 061, glit@glit.cz, https://www.glit.cz/kontakty/
+
+## Stránky
+
+- [Hlavní stránka](https://gympl-litomysl.cz/): hra, projekty, život ve škole a termíny pro uchazeče
+- [Všechna fakta a zdroje](https://gympl-litomysl.cz/fakta.html): fakta o škole ve skupinách, u každého odkaz na zdroj
+- [Fakta jako prostý text](https://gympl-litomysl.cz/fakta.md): stejná fakta s názvy zdrojů
+
+## Škola
+
+- [Oficiální web gymnázia](https://www.glit.cz/)
+- [Pro uchazeče](https://www.glit.cz/pro-uchazece/)
+
+## Videa
+
+- [Balónky s GPS](https://www.youtube.com/watch?v=g6YxDz-zYNs): film, 4 minuty
+- [Tisíc let Litomyšle ve 3D](https://www.youtube.com/watch?v=pqZA-8frqiw): film, 9 minut
+- [Kanál @SkolniSpeedrun](https://www.youtube.com/@SkolniSpeedrun)
