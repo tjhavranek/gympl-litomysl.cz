@@ -683,6 +683,21 @@ p,li,figcaption{text-wrap:pretty}.pata strong{text-wrap:balance}
 @media (min-width:40rem) and (max-width:61.9rem) and (min-height:31rem){.start,.ticho-dole{margin-top:.5rem}}
 @media (min-width:62rem){.klavesy{top:3.6rem}}
 .ticho-t .t2{display:block}
+/* okno vyssi nez sirsi (monitor na vysku, velky iPad): start i cil zustanou v mape; skryte tlacitko nesmi roztahnout stranku */
+.hra{overflow-x:clip}
+@media (min-width:62rem){.hra{max-height:100vw}}
+/* zvetsene pismo v telefonu */
+@media (max-width:39.9rem){.tz-text .tz-velke,.kv-uvod b{white-space:normal}.znacka{min-width:0}.znacka svg{flex:0 1 1.4rem;min-width:0}}
+/* hrajici video na telefonu nalezato */
+@media (orientation:landscape) and (max-height:30rem) and (max-width:61.9rem){div.video{width:min(100%,calc((100svh - 1rem)*16/9));margin-inline:auto}}
+/* starsi Safari bez <dialog> a aspect-ratio */
+.kino:not([open]){display:none}
+@supports not (aspect-ratio:1){div.video{padding-top:56.25%}.video iframe{top:0;left:0}}
+/* jmena u planetek vetsi (navrh Zuzany) */
+.planetky a{font-size:clamp(1.25rem,6.4vw,1.6rem)}
+@media (min-width:44rem){.planetky a{font-size:2.3rem}}
+/* nizky notebook: hodiny mensi, aby je karta s otazkou nezakryla */
+@media (min-width:62rem) and (max-height:44rem){.hodiny{top:3.2rem;font-size:3.2rem}}
 </style>
 </head>
 <body>
@@ -788,7 +803,7 @@ p,li,figcaption{text-wrap:pretty}.pata strong{text-wrap:balance}
           <span class="hraj" aria-hidden="true">4&nbsp;minuty</span>
         </a>
         <h3>Balónky s&nbsp;GPS</h3>
-        <p>Dan si sám počítal, jak rychle balónky stoupají a&nbsp;kam je zanese vítr. Při prvním letu jeden praskl a&nbsp;zbylé dva snesly hodinky dolů jako padák. Hodinky ze čtvrtého letu se zatím nenašly. Dan projekt přihlásil do soutěže AMAVET.</p>
+        <p>Dan si sám počítal, jak rychle balónky stoupají a&nbsp;kam je zanese vítr. Už při prvním letu jeden praskl a&nbsp;zbylé dva snesly hodinky s&nbsp;GPS dolů jako padák. Hodinky ze čtvrtého letu se zatím nenašly. Dan projekt přihlásil do soutěže AMAVET.</p>
         <p class="odkazy"><a href="https://meta-analysis.cz/komentare/litomysl-kdo-lip-odhadne-kam-doleti-balonky/">Celý příběh</a><a href="https://www.youtube.com/watch?v=g6YxDz-zYNs" target="_blank" rel="noopener">Film na YouTube</a></p>
       </article>
       <article class="projekt">
@@ -829,9 +844,9 @@ p,li,figcaption{text-wrap:pretty}.pata strong{text-wrap:balance}
 
 <section class="kavarna sekce" id="kavarna" aria-labelledby="h-kavarna">
   <div class="w">
-    <p class="kv-nova"><strong>V&nbsp;prváku jsou všichni noví.</strong> V&nbsp;září 2026 odjeli hned druhý den školy na třídenní kurz a&nbsp;seznamovali se při pravěkém golfu.</p>
+    <p class="kv-nova"><strong>V&nbsp;prváku jsou všichni noví.</strong> V&nbsp;září 2026 odjeli s&nbsp;primány hned druhý den školy na třídenní kurz a&nbsp;seznamovali se při pravěkém golfu.</p>
     <h2 id="h-kavarna">Kavárna z&nbsp;Harryho Pottera</h2>
-    <p class="kv-uvod">Studenti ji otevřeli ve třídě na Charity&nbsp;Day. Vedle bylo kubánské kasino s&nbsp;ruletou, francouzská kavárna a&nbsp;módní přehlídka. <span>Za jeden den v&nbsp;roce 2025 vybrali</span> <b>306&nbsp;322&nbsp;Kč</b> na stacionář pro dospělé s&nbsp;handicapem.</p>
+    <p class="kv-uvod">Studenti ji otevřeli ve třídě na Charity&nbsp;Day. Vedle bylo kubánské kasino s&nbsp;ruletou, francouzská kavárna a&nbsp;módní přehlídka. <span>Za jeden den v&nbsp;roce 2025 vybrali</span> <b>306&nbsp;322 Kč</b> na stacionář pro dospělé s&nbsp;handicapem.</p>
     <ul class="radky">
       <li>Při dějepisu občas projde po chodbě husita s&nbsp;cepem.</li>
       <li>Kdo vyhraje vánoční volejbal, hraje proti učitelům. V&nbsp;letech 2024, 2025 i&nbsp;2026 učitelé prohráli.</li>
@@ -894,8 +909,8 @@ p,li,figcaption{text-wrap:pretty}.pata strong{text-wrap:balance}
         </li>
         <li class="t-nej">
           <b>Stovky milionů&nbsp;km</b>
-          <h3>Tři planetky za jednoho robota</h3>
-          <p>Tři studenti litomyšlského gymplu postavili robota a&nbsp;v&nbsp;roce 2009 s&nbsp;ním v&nbsp;Americe dostali na světové soutěži Intel ISEF první cenu za týmový projekt z&nbsp;elektrotechniky a&nbsp;strojírenství. Po každém z&nbsp;nich se jmenuje jedna planetka mezi Marsem a&nbsp;Jupiterem. Čtvrtou má student, který tam v&nbsp;roce 2011 získal druhou cenu v&nbsp;informatice.</p>
+          <h3>Čtyři planetky se&nbsp;jmenují po&nbsp;studentech</h3>
+          <p>Obíhají mezi Marsem a&nbsp;Jupiterem. Tři mají jména studentů litomyšlského gymplu, kteří postavili robota a&nbsp;v&nbsp;roce 2009 s&nbsp;ním v&nbsp;Americe dostali na světové soutěži Intel ISEF první cenu za týmový projekt z&nbsp;elektrotechniky a&nbsp;strojírenství. Čtvrtá se jmenuje po studentovi, který tam v&nbsp;roce 2011 získal druhou cenu v&nbsp;informatice.</p>
         </li>
       </ol>
       <p class="pas-nasa" id="pas-nasa">Najdeš je v&nbsp;katalogu NASA:</p>
@@ -944,7 +959,7 @@ p,li,figcaption{text-wrap:pretty}.pata strong{text-wrap:balance}
     </div>
     <div class="ai-text">
       <p>Široký rozhled má dneska větší cenu než dřív.</p>
-      <p>Kdo něco ví z&nbsp;fyziky, dějepisu i&nbsp;češtiny, pozná, kdy se AI plete, a&nbsp;zvládne s&nbsp;ní mnohem víc. Škola to v&nbsp;<a href="https://www.glit.cz/rocnikova-prace/">pokynech k&nbsp;ročníkové práci</a> říká krátce: „používat, ne&nbsp;zneužívat&nbsp;AI“.</p>
+      <p>Kdo něco ví z&nbsp;fyziky, dějepisu i&nbsp;češtiny, pozná, kdy se AI plete, a&nbsp;zvládne s&nbsp;ní mnohem víc. Škola má v&nbsp;<a href="https://www.glit.cz/rocnikova-prace/">pokynech k&nbsp;ročníkové práci</a> napsáno: „používat, ne&nbsp;zneužívat&nbsp;AI“.</p>
       <p>Absolventka <a href="https://www.glit.cz/#co-o-nas-rikaji">Hanka Vrbicová</a> je keramička. Díky chemii a&nbsp;rozhledu z&nbsp;gymplu vyvíjí nové glazury.</p>
     </div>
   </div>
@@ -966,16 +981,16 @@ p,li,figcaption{text-wrap:pretty}.pata strong{text-wrap:balance}
   <div class="w rd-g">
     <div class="rd-nadpis"><h2 id="h-rodice">Pro rodiče</h2><a class="rd-terminy" href="#prijd">Termíny a&nbsp;přihlášky</a></div>
     <div class="rd-vlevo">
-      <p class="rd-hlavni"><b>159 ze&nbsp;167</b> absolventů z&nbsp;let 2024 až 2026 přijali na vysokou školu, 17&nbsp;z&nbsp;nich na lékařské fakulty.</p>
+      <p class="rd-hlavni"><b>159 ze&nbsp;167</b> absolventů z&nbsp;let 2024 až 2026 přijali na vysokou školu, 17&nbsp;z&nbsp;nich na lékařské fakulty a&nbsp;27 na techniku.</p>
       <p class="zdroje"><a class="tl tl-ink" href="fakta.html">Všechna fakta a&nbsp;zdroje</a></p>
     </div>
     <div class="rd-vpravo">
       <ul class="rd-seznam">
         <li>V&nbsp;prosinci 2024 a&nbsp;v&nbsp;listopadu 2025 zvládlo 48&nbsp;z&nbsp;51&nbsp;studentů zkoušku Cambridge na úrovni, na kterou se přihlásili.</li>
-        <li>Kraj v&nbsp;anketě Učitel roku ocenil zdejší chemikářku a&nbsp;dějepisářku. Fyziku učí docent.</li>
-        <li>Kvartán vyhrál celostátní fyzikální soutěž FYKOS v&nbsp;kategorii prváků ze středních škol.</li>
+        <li>Kraj v&nbsp;anketě Učitel roku ocenil zdejší chemikářku a&nbsp;dějepisářku. Fyziku učí i&nbsp;docent.</li>
+        <li>Kvartán, tedy deváťák, vyhrál celostátní fyzikální soutěž FYKOS v&nbsp;kategorii prváků ze středních škol.</li>
         <li>Na nižším gymnáziu zůstává mobil v&nbsp;celém areálu vypnutý v&nbsp;tašce, i&nbsp;o&nbsp;přestávkách.</li>
-        <li>Na čtyřleté i&nbsp;na osmileté studium berou po 30&nbsp;lidech. V&nbsp;roce 2026 o&nbsp;ně nakonec soutěžilo 53&nbsp;deváťáků a&nbsp;52&nbsp;páťáků, ostatní se dostali na školu, kterou měli na přihlášce výš. Poslednímu přijatému deváťákovi stačilo 85&nbsp;bodů ze&nbsp;135, páťákovi 52&nbsp;ze&nbsp;130.</li>
+        <li>V&nbsp;roce 2026 vzali 30&nbsp;z&nbsp;53&nbsp;deváťáků a&nbsp;30&nbsp;z&nbsp;52&nbsp;páťáků, tedy víc než polovinu. Kdo se dostal na školu, kterou měl na přihlášce výš, v&nbsp;těch číslech není. Poslednímu přijatému deváťákovi stačilo 85&nbsp;bodů ze&nbsp;135, páťákovi 52&nbsp;ze&nbsp;130.</li>
       </ul>
       <div class="rd-hlas">
         <blockquote class="hlas" cite="https://meta-analysis.cz/komentare/gymnazium"><p>„První dva měsíce v&nbsp;primě se sice pral s&nbsp;vyšším tempem, ale pak si zvykl, je spokojený v&nbsp;kolektivu, škola ho moc baví. Myslím, že nakonec i&nbsp;kvůli té náročnosti.“</p><footer>Tomáš Havránek, profesor ekonomie na Univerzitě Karlově, absolvent gymplu a&nbsp;Danův táta</footer></blockquote>
@@ -990,7 +1005,7 @@ p,li,figcaption{text-wrap:pretty}.pata strong{text-wrap:balance}
     <div class="prijd-hlava">
       <h2 id="h-prijd"><span>Přijď</span> se podívat</h2>
       <div class="terminy" id="terminy">
-        <p class="dalsi">Další termíny vypisuje škola na podzim.</p>
+        <p class="dalsi">Termíny jsou na webu školy.</p>
       </div>
       <p class="kontakt">Zeptej se školy: <a href="tel:+420461615061">461&nbsp;615&nbsp;061</a>, <a href="mailto:glit@glit.cz">glit@glit.cz</a></p>
       <a class="tl tl-ink" id="web-skoly" href="https://www.glit.cz/pro-uchazece/">Pro uchazeče na glit.cz</a>
@@ -1035,8 +1050,8 @@ p,li,figcaption{text-wrap:pretty}.pata strong{text-wrap:balance}
 var TERMINY=[
   {plati_do:'2027-01-20',text:'*Den otevřených dveří*, středa 20. ledna 2027. Prohlídky v 10, 13, 14, 15 a 16 hodin. K tomu workshopy v odborných učebnách. Zaregistruj\u00a0se\u00a0předem.',odkaz:'https://www.glit.cz/pro-uchazece/#den-otevrenych-dveri',tlacitko:'Registrace na webu školy',nahore:'Den otevřených dveří 20. 1.',kratce:'Prohlídky 20. 1.',udalost:{nazev:'Den otevřených dveří',od:'2027-01-20T10:00:00+01:00',do:'2027-01-20'}},
   {plati_do:'2027-02-22',text:'*Přihlášky* od 1. do 22. února 2027.',nahore:'Přihlášky do 22. února',kratce:'Přihlášky'},
-  {plati_do:'2027-02-22',text:'*Přípravný kurz zdarma* pro ty, kdo se hlásí na tenhle gympl: středy 3., 10., 24. a 31. března od 14 hodin. Přihlas se do 22. února.',odkaz:'https://www.glit.cz/pro-uchazece/#pripravne-kurzy',odkazText:'Přihláška na kurz'},
-  {plati_do:'2027-03-03',text:'*Zkoušky nanečisto zdarma*, středa 17. března od 12:30. Přihlas se do 3. března.',odkaz:'https://www.glit.cz/pro-uchazece/#pripravne-kurzy',odkazText:'Přihláška nanečisto',nahore:'Nanečisto 17. března',kratce:'Nanečisto 17. 3.'},
+  {plati_do:'2027-02-22',text:'*Přípravný kurz zdarma* pro ty, kdo se hlásí na tenhle gympl: středy 3., 10., 24. a 31. března od 14 hodin. Přihlas se do 22. února.',odkaz:'https://www.glit.cz/pro-uchazece/#pripravne-kurzy',odkazText:'Zapsat se na kurz'},
+  {plati_do:'2027-03-03',text:'*Zkoušky nanečisto zdarma*, středa 17. března od 12:30. Přihlas se do 3. března.',odkaz:'https://www.glit.cz/pro-uchazece/#pripravne-kurzy',odkazText:'Zapsat se na zkoušky nanečisto',nahore:'Nanečisto 17. března',kratce:'Nanečisto 17. 3.'},
   {plati_do:'2027-04-15',text:'*Přijímačky*',radky:[{plati_do:'2027-04-13',text:'Po 9. třídě: 12. a 13. dubna 2027'},{plati_do:'2027-04-15',text:'Po 5. třídě: 14. a 15. dubna 2027'}],nahore:'Přijímačky v dubnu',kratce:'Přijímačky'}
 ];
 
@@ -1118,7 +1133,7 @@ trasa.setAttribute('d',dT);
 var delky=[0];for(i=1;i<T.length;i++)delky.push(delky[i-1]+Math.hypot(T[i][0]-T[i-1][0],T[i][1]-T[i-1][1]));
 var L=trasa.getTotalLength();
 /* delka krivky v kazdem bode GPS, at balonky i pocitadlo sedi presne na bodech */
-var lenAt=T.map(function(p){var nej=0,dm=1e9,l,q,dd;for(l=0;l<=L;l+=L/500){q=trasa.getPointAtLength(l);dd=Math.hypot(q.x-p[0],q.y-p[1]);if(dd<dm){dm=dd;nej=l}}return nej});
+var lenAt=T.map(function(p){var a=0,b=L,m,n;for(n=0;n<18;n++){m=(a+b)/2;if(trasa.getPointAtLength(m).x<p[0])a=m;else b=m}return b});
 lenAt[0]=0;lenAt[T.length-1]=L;
 var E3=lenAt[3]/L,E4=lenAt[4]/L,KM3=Math.round(delky[3]*LET_KM/delky[delky.length-1]),KM4=Math.round(delky[4]*LET_KM/delky[delky.length-1]);
 function kmNa(l){for(var j=1;j<lenAt.length;j++)if(l<=lenAt[j]||j===lenAt.length-1){var f=omez((l-lenAt[j-1])/((lenAt[j]-lenAt[j-1])||1),0,1);return (delky[j-1]+(delky[j]-delky[j-1])*f)*LET_KM/delky[delky.length-1]}return LET_KM}
@@ -1203,7 +1218,7 @@ function karta(){if(!kartaMQ.matches||(stav!=='ticho'&&stav!=='ozvaly'))return;
       w=tichoEl.offsetWidth,vy=(hra.classList.add('meri'),Math.max(tichoEl.offsetHeight,ozvEl.offsetHeight)),ml=(hra.classList.remove('meri'),ox+14),mr=ox+m.width-14,mt=oy+14,mb=oy+m.height-14,ho=hodiny.getBoundingClientRect(),
       hu=hud.parentNode.getBoundingClientRect(),zak=[[ho.left-h.left-8,ho.top-h.top-8,ho.right-h.left+8,ho.bottom-h.top+8],[hu.left-h.left-8,hu.top-h.top-8,hu.right-h.left+8,hu.bottom-h.top+8]],vyber=null;
   if(tip){var tp=doPx(tip,b);zak.push([ox+tp[0]-18,oy+tp[1]-36,ox+tp[0]+18,oy+tp[1]+18])}
-  [[x+30,y-vy-24],[x+34,y-vy+4],[x-w-30,y+28],[x-w-34,y+6],[x-w/2,y-vy-36]].forEach(function(c){if(vyber)return;var r=[c[0],c[1],c[0]+w,c[1]+vy];
+  [[x+30,y-vy-24],[x+34,y-vy+4],[x+38,Math.max(y-vy+4,ho.bottom-h.top+9)],[x-w-30,y+28],[x-w-34,y+6],[Math.max(ml,x-w-10),y+40],[x-w/2,y-vy-36]].forEach(function(c){if(vyber)return;var r=[c[0],c[1],c[0]+w,c[1]+vy];
     if(r[0]<ml||r[2]>mr||r[1]<mt||r[3]>mb)return;for(var j=0;j<zak.length;j++)if(kriz(r,zak[j]))return;vyber=c});
   if(!vyber)vyber=[omez(x+30,ml,mr-w),omez(y-vy-24,mt,mb-vy)];
   hra.style.setProperty('--kx',Math.round(vyber[0])+'px');hra.style.setProperty('--ky',Math.round(vyber[1])+'px')}
@@ -1216,7 +1231,7 @@ function uTipu(){tlRam=null;if(!vedleMQ.matches||stav!=='tip'||!tip)return;
       hore=m.top-h.top<60?62:10,vx=omez(q[0]-w/2,10,m.width-w-10),vy=omez(q[1]-v/2,hore,m.height-v-10),
       R=[q[0]+dal,vy],L0=[q[0]-dal-w,vy],D=[vx,q[1]+dal],N0=[vx,q[1]-v-dal];
   if(!tipKG.classList.contains('skryte')){var km=doPx([tipKG._x,tipKG._y],b);zak.push([km[0]-30*u,km[1]-13*u,km[0]+30*u,km[1]+13*u])}
-  (vp?[R,D,N0,L0]:[L0,D,N0,R]).forEach(function(c,i){var o=[c[0],c[1],c[0]+w,c[1]+v],sk=i+1e3*(Math.max(0,10-o[0])+Math.max(0,o[2]-m.width+10)+Math.max(0,hore-o[1])+Math.max(0,o[3]-m.height+10));
+  (vp?[R,D,N0,L0]:[L0,D,N0,R]).forEach(function(c,i){var o=[c[0],c[1],c[0]+w,c[1]+v],sk=i+1e3*(Math.max(0,10-o[0])+Math.max(0,o[2]-m.width+10)+Math.max(0,hore-o[1])+Math.max(0,o[3]-Math.min(m.height,window.innerHeight-m.top)+10));
     zak.forEach(function(z){if(kriz(o,z))sk+=100});if(sk<nej){nej=sk;vyb=c}});
   tlRam=[vyb[0]-3,vyb[1]-3,vyb[0]+w+3,vyb[1]+v+3];
   hra.style.setProperty('--px',Math.round(m.left-h.left+vyb[0])+'px');hra.style.setProperty('--py',Math.round(m.top-h.top+vyb[1])+'px')}
@@ -1283,6 +1298,8 @@ function ticho(){nastav('ticho');clearTimeout(klidT);mapa.classList.add('klid','
   cekej(RM.matches?0:360,function(){ukaz(balG,false);ukaz(tichoG,true)});
   /* Volby jsou tam, kde bylo tlacitko startu. Prvnich 0,9 s se klepnuti nepocita, aby je nezvolil druhy dotyk urceny startu. */
   function volba(){hra.classList.add('volba');ostraOd=Date.now()+900;cekej(900,function(){hra.classList.add('ostra')});karta();
+    /* v nizkem okne si stranka k otazce dojede sama */
+    var pod=$('leti').getBoundingClientRect().bottom+12-window.innerHeight;if(pod>0)window.scrollBy({top:pod,behavior:RM.matches?'auto':'smooth'});
     hlas('GPS mlčí. Tady byly v 10:31 a letěly 43 km/h. Pak nic. Je 11:05. AI píše Danovi: nejspíš přistály. Přistály, nebo letí?');
     if(zKlaves)$('pristaly').focus({preventScroll:true})}
   if(RM.matches){cas(665);volba();return}
@@ -1366,11 +1383,13 @@ kopirovat.addEventListener('click',function(){kopiruj(odkaz(),kopirovat)});
 (function(){
 var kino=$('kino'),ram=$('kino-ram'),foto=$('foto'),koren=d.documentElement,hraje=null;
 function zastav(){if(hraje){if(hraje.ram.parentNode)hraje.ram.parentNode.replaceChild(hraje.odkaz,hraje.ram);hraje=null}}
+var naVysku=window.matchMedia('(orientation:portrait)');
+if(naVysku.addEventListener)naVysku.addEventListener('change',function(){var h=hraje;if(h&&h.videt)setTimeout(function(){if(hraje===h)h.ram.scrollIntoView({block:'center',behavior:'instant'})},380)});
 function vlozit(kam,id,nazev){var f=d.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0&playsinline=1';f.title=nazev;
   f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.referrerPolicy='strict-origin-when-cross-origin';kam.appendChild(f);return f}
 /* Pod otevrenym oknem se stranka neposouva; misto po posuvniku se doplni, aby obsah neposkocil.
    Otevreni prida krok do historie, takze Zpet v prohlizeci i na telefonu okno jen zavre. */
-function otevri(okno){koren.style.paddingRight=(window.innerWidth-koren.clientWidth)+'px';koren.classList.add('bez-rolovani');okno.showModal();
+function otevri(okno){okno._od=Date.now();koren.style.paddingRight=(window.innerWidth-koren.clientWidth)+'px';koren.classList.add('bez-rolovani');okno.showModal();
   try{history.pushState({okno:okno.id},'')}catch(e){}}
 function zavreno(okno){koren.classList.remove('bez-rolovani');koren.style.paddingRight='';
   try{if(history.state&&history.state.okno===okno.id)history.back()}catch(e){}}
@@ -1378,10 +1397,12 @@ window.addEventListener('popstate',function(){zastav();[kino,foto].forEach(funct
 d.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[data-yt]');if(!a||location.protocol==='file:')return;
   var id=a.getAttribute('data-yt'),nazev=a.getAttribute('data-nazev');
   if(a.hasAttribute('data-short')){if(!kino.showModal)return;e.preventDefault();zastav();ram.textContent='';vlozit(ram,id,nazev);otevri(kino)}
-  else{e.preventDefault();zastav();var b=d.createElement('div');b.className='video';a.parentNode.replaceChild(b,a);hraje={ram:b,odkaz:a};vlozit(b,id,nazev).focus()}});
+  else{e.preventDefault();zastav();var b=d.createElement('div');b.className='video';a.parentNode.replaceChild(b,a);hraje={ram:b,odkaz:a,videt:true};
+    if(window.IntersectionObserver)new IntersectionObserver(function(z){if(hraje&&hraje.ram===b)hraje.videt=z[z.length-1].intersectionRatio>=.5},{threshold:.5}).observe(b);
+    vlozit(b,id,nazev).focus();b.scrollIntoView({block:'nearest'})}});
 function okno(o,zavrit,uklid){if(!o)return;
   o.addEventListener('close',function(){if(uklid)uklid();zavreno(o)});
-  o.addEventListener('click',function(e){if(e.target===o)o.close()});
+  o.addEventListener('click',function(e){if(e.target===o&&Date.now()-o._od>500)o.close()});
   $(zavrit).addEventListener('click',function(){o.close()})}
 okno(kino,'kino-zavrit',function(){ram.textContent=''});
 okno(foto,'foto-zavrit');
@@ -1438,7 +1459,7 @@ var blok=$('terminy'),sek=$('prijd'),prouzek=$('prouzek');if(!blok||!window.TERM
 function sazba(t){return t.replace(/(^|[\s(*])([aikosuvzAIKOSUVZ]) /g,'$1$2\u00a0').replace(/(\d\.?) (?=\d|ledna|února|března|dubna|května|června|července|srpna|září|října|listopadu|prosince|hodin|třídě)/g,'$1\u00a0')}
 function veta(p,t){sazba(t).split('*').forEach(function(c,i){if(!c)return;if(i%2){var e=d.createElement('strong');e.textContent=c;p.appendChild(e)}else p.appendChild(d.createTextNode(c))})}
 var zbyva=TERMINY.filter(function(t){return t.plati_do>=DNES});
-if(!zbyva.length)return; /* nic nezbyva: zustava trvala veta a odkaz na web skoly */
+if(!zbyva.length){blok.firstElementChild.textContent='Další termíny vypisuje škola na podzim.';return} /* nic nezbyva: zustava trvala veta a odkaz na web skoly */
 var ol=d.createElement('ol');ol.className='plan';
 blok.textContent='';sek.classList.add('ma-terminy');blok.appendChild(ol);
 /* vsechny terminy na jedne ose, prijimacky posledni; zadny prepinac, obe skupiny jsou videt naraz */
