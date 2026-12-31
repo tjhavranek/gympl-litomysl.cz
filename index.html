@@ -713,7 +713,7 @@ p,li,figcaption{text-wrap:pretty}.pata strong{text-wrap:balance}
 <section class="hra" id="hra" data-stav="cekam" aria-labelledby="h1">
   <div class="hra-top">
     <h1 id="h1">Kde přistály tři balónky z&nbsp;Litomyšle?</h1>
-    <p class="odpoved" id="odpoved" aria-hidden="true"><strong>V&nbsp;lese u&nbsp;Zlína, 118&nbsp;km od Litomyšle.</strong> <span>Letěly něco přes dvě hodiny. <i id="ai-veta"></i></span></p>
+    <p class="odpoved" id="odpoved" aria-hidden="true"><strong>V&nbsp;lese u&nbsp;Zlína, 118&nbsp;km od Litomyšle.</strong> <span>Letěly něco přes dvě hodiny. Jeden praskl.<i id="ai-veta"></i></span></p>
   </div>
 
   <div class="mapa" id="mapa" tabindex="0" role="application" aria-label="Mapa okolí Litomyšle. Klepni tam, kde podle tebe balónky přistály. Z klávesnice: šipky posouvají tip, Enter pouští balónky.">
@@ -1013,7 +1013,7 @@ p,li,figcaption{text-wrap:pretty}.pata strong{text-wrap:balance}
 
 <dialog class="kino" id="foto" aria-label="Fotka z místa přistání">
   <button class="kino-zavrit" id="foto-zavrit" type="button">Zavřít</button>
-  <figure class="foto-ram"><img id="foto-img" data-src="assets/les-u-zlina.webp" data-src-vyska="assets/les-u-zlina-vyska.webp" alt="Dva fialové balónky leží v lese na spadaném listí."><figcaption>Takhle skončily v&nbsp;lese u&nbsp;Zlína.</figcaption></figure>
+  <figure class="foto-ram"><img id="foto-img" data-src="assets/les-u-zlina.webp" data-src-vyska="assets/les-u-zlina-vyska.webp" alt="Dva fialové balónky leží v lese na spadaném listí."><figcaption>Takhle skončily v&nbsp;lese u&nbsp;Zlína. Třetí balónek praskl.</figcaption></figure>
 </dialog>
 
 <dialog class="kino" id="kino" aria-label="Video">
@@ -1344,7 +1344,7 @@ function konec(){nastav('vysledek');mapa.classList.remove('ztichlo');hra.classLi
   var v=!poprve?'Napodruhé už to víš. Poprvé to bylo'+N+prvni.ch+N+'km.':ch<=3?'Podezřele přesné. Fakt poprvé?':kdoVyhral(ch,radky);
   verdikt.textContent=v;odpoved.setAttribute('aria-hidden','false');
   prvniTipP.textContent=poprve?'':'Posílá se tvůj první tip: '+prvni.ch+N+'km.';
-  hlas('V lese u Zlína, 118 km od Litomyšle. Letěly něco přes dvě hodiny. '+v+' O kolik se kdo spletl: '+radky.map(function(r){return r.m+'. '+r.n+' '+r.v+' km'}).join(', ')+'.')}
+  hlas('V lese u Zlína, 118 km od Litomyšle. Letěly něco přes dvě hodiny. Jeden praskl. '+v+' O kolik se kdo spletl: '+radky.map(function(r){return r.m+'. '+r.n+' '+r.v+' km'}).join(', ')+'.')}
 fotoTl.addEventListener('click',function(e){e.stopPropagation();if(otevriFoto)otevriFoto()});
 
 /* Poslat kamaradovi: v odkazu je zamceny tip z prvniho pokusu, vysledek se neprozradi.
