@@ -673,6 +673,15 @@ p,li,figcaption{text-wrap:pretty}.pata strong{text-wrap:balance}
 .mys{display:none}@media (hover:hover) and (pointer:fine){.mys{display:inline}.prst{display:none}}
 .kino{--fokus:#fff}
 .pata .pata-neof{opacity:1;margin-top:1rem}.budova figcaption a{white-space:nowrap}
+@media (min-width:40rem),(orientation:landscape) and (max-height:30rem){
+  .hra .start .tl{position:absolute;grid-area:auto;left:var(--px,60%);top:var(--py,50%);z-index:7;width:auto;min-width:0;padding-inline:1.15rem;box-shadow:0 .4rem 1.3rem rgba(5,7,26,.45);white-space:nowrap}
+  .hra:not([data-stav=tip]) .start .tl{visibility:hidden}
+}
+/* nizke telefony (iPhone SE): pokyn i tlacitko se musi vejit na prvni obrazovku */
+@media (max-width:39.9rem) and (max-height:36rem) and (orientation:portrait){.mapa,.ma-kamarada .mapa{height:12.4rem}}
+/* tablet na vysku: bez diry nad pokynem a volbami; napoveda klaves nepresahuje do listy */
+@media (min-width:40rem) and (max-width:61.9rem) and (min-height:31rem){.start,.ticho-dole{margin-top:.5rem}}
+@media (min-width:62rem){.klavesy{top:3.6rem}}
 </style>
 </head>
 <body>
@@ -819,7 +828,7 @@ p,li,figcaption{text-wrap:pretty}.pata strong{text-wrap:balance}
 
 <section class="kavarna sekce" id="kavarna" aria-labelledby="h-kavarna">
   <div class="w">
-    <p class="kv-nova"><strong>Po devítce začíná úplně nová třída.</strong> Druhý den školy v&nbsp;září 2026 odjela na třídenní kurz a&nbsp;seznamovala se při pravěkém golfu.</p>
+    <p class="kv-nova"><strong>V&nbsp;prváku jsou všichni noví.</strong> V&nbsp;září 2026 odjeli hned druhý den školy na třídenní kurz a&nbsp;seznamovali se při pravěkém golfu.</p>
     <h2 id="h-kavarna">Kavárna z&nbsp;Harryho Pottera</h2>
     <p class="kv-uvod">Studenti ji otevřeli ve třídě na Charity&nbsp;Day. Vedle bylo kubánské kasino s&nbsp;ruletou, francouzská kavárna a&nbsp;módní přehlídka. <span>Za jeden den v&nbsp;roce 2025 vybrali</span> <b>306&nbsp;322&nbsp;Kč</b> na stacionář pro dospělé s&nbsp;handicapem.</p>
     <ul class="radky">
@@ -910,7 +919,7 @@ p,li,figcaption{text-wrap:pretty}.pata strong{text-wrap:balance}
 
 <section class="ctyri-s sekce" id="ctyri" aria-labelledby="h-ctyri">
   <div class="w">
-    <h2 id="h-ctyri">Čtyři z&nbsp;jedné třídy</h2>
+    <h2 id="h-ctyri">Čtyři projekty z&nbsp;jedné třídy</h2>
     <ul class="ctyri">
       <li><b>Komety</b> měřil jejich jasnost</li>
       <li><b>Telata</b> srovnával mléko a&nbsp;krmnou směs</li>
@@ -1172,6 +1181,7 @@ function prekazky(b){var st=doPx(S,b),zak=[[st[0]-95*u,st[1]-13*u,st[0]+13*u,st[
   if(stav==='vysledek'){var q1=doPx(PD,b),q2=doPx(PA,b);zak.push([q1[0]-11*u,q1[1]-28*u,q1[0]+46*u,q1[1]+11*u],[q2[0]-38*u,q2[1]-9*u,q2[0]+10*u,q2[1]+30*u]);
     if(fotoPx)zak.push([fotoPx[0]-fotoPx[2],fotoPx[1]-fotoPx[2],fotoPx[0]+fotoPx[2],fotoPx[1]+fotoPx[2]]);
     T.slice(1,-1).forEach(function(p){okoli(p,7*u)});okoli(C,13*u)}
+  if(stav==='tip'&&tlRam)zak.push(tlRam,tlRam,tlRam);
   return zak}
 /* kamaraduv tip: znacka, a kdyz lezi mimo vyrez mapy, stitek u okraje se sipkou spravnym smerem */
 function kamUmisti(b){var vid=kamarad[0]>b.x0+9/k&&kamarad[0]<b.x1-9/k&&kamarad[1]>b.y0+9/k&&kamarad[1]<b.y1-9/k,p=vid?kamarad:doMapy(kamarad),w=7*7.3+13+(vid?0:20);
@@ -1194,7 +1204,20 @@ function karta(){if(!kartaMQ.matches||(stav!=='ticho'&&stav!=='ozvaly'))return;
     if(r[0]<ml||r[2]>mr||r[1]<mt||r[3]>mb)return;for(var j=0;j<zak.length;j++)if(kriz(r,zak[j]))return;vyber=c});
   if(!vyber)vyber=[omez(x+30,ml,mr-w),omez(y-vy-24,mt,mb-vy)];
   hra.style.setProperty('--kx',Math.round(vyber[0])+'px');hra.style.setProperty('--ky',Math.round(vyber[1])+'px')}
-function prekresli(){meritko();pxs.forEach(place);cary.forEach(tl);trasa.style.strokeWidth=(3.6*u/k).toFixed(3);orez();if(stav==='vysledek')fotka();stitky();karta()}
+/* Na pocitaci, tabletu a telefonu na sirku stoji Pustit balonky primo u spendliku: oci jsou tam, kam se kliklo.
+   Na telefonu na vysku zustava pod mapou na miste pokynu (TH: mobil nemenit). Tlacitko nesmi zakryt spendlik, balonky ani vyjet z mapy. */
+var tlRam=null,vedleMQ=window.matchMedia('(min-width:40rem),(orientation:landscape) and (max-height:30rem)');
+function uTipu(){tlRam=null;if(!vedleMQ.matches||stav!=='tip'||!tip)return;
+  var m=mapa.getBoundingClientRect(),h=hra.getBoundingClientRect(),b=hranice(),q=doPx(tip,b),st=doPx(S,b),w=tlac.offsetWidth,v=tlac.offsetHeight,dal=22*u,vp=q[0]>=st[0],nej=1e9,vyb=null,
+      zak=[[st[0]-34*u,st[1]-34*u,st[0]+34*u,st[1]+34*u],[q[0]-14*u,q[1]-14*u,q[0]+14*u,q[1]+14*u]],
+      hore=m.top-h.top<60?62:10,vx=omez(q[0]-w/2,10,m.width-w-10),vy=omez(q[1]-v/2,hore,m.height-v-10),
+      R=[q[0]+dal,vy],L0=[q[0]-dal-w,vy],D=[vx,q[1]+dal],N0=[vx,q[1]-v-dal];
+  if(!tipKG.classList.contains('skryte')){var km=doPx([tipKG._x,tipKG._y],b);zak.push([km[0]-30*u,km[1]-13*u,km[0]+30*u,km[1]+13*u])}
+  (vp?[R,D,N0,L0]:[L0,D,N0,R]).forEach(function(c,i){var o=[c[0],c[1],c[0]+w,c[1]+v],sk=i+1e3*(Math.max(0,10-o[0])+Math.max(0,o[2]-m.width+10)+Math.max(0,hore-o[1])+Math.max(0,o[3]-m.height+10));
+    zak.forEach(function(z){if(kriz(o,z))sk+=100});if(sk<nej){nej=sk;vyb=c}});
+  tlRam=[vyb[0]-3,vyb[1]-3,vyb[0]+w+3,vyb[1]+v+3];
+  hra.style.setProperty('--px',Math.round(m.left-h.left+vyb[0])+'px');hra.style.setProperty('--py',Math.round(m.top-h.top+vyb[1])+'px')}
+function prekresli(){meritko();pxs.forEach(place);cary.forEach(tl);trasa.style.strokeWidth=(3.6*u/k).toFixed(3);orez();if(stav==='vysledek')fotka();uTipu();stitky();karta()}
 prekresli();
 if(window.ResizeObserver)new ResizeObserver(prekresli).observe(mapa);else window.addEventListener('resize',prekresli);
 if(d.fonts&&d.fonts.ready)d.fonts.ready.then(prekresli);
@@ -1210,12 +1233,14 @@ function nastavTip(p){tip=p=ctiKod('#t='+kod(p))||p; /* stejne zaokrouhleni jako
   move(tipG,p[0],p[1]);ukaz(tipG,true);znovuPop(tipIn);
   usek(tipC,S,p);ukaz(tipC,true);move(tipKG,(S[0]+p[0])/2,(S[1]+p[1])/2);chipT(tipK,km+N+'km');ukaz(tipKG,!blizko);
   ukaz(duchC,false);ukaz(duchG,false);
-  nastav('tip');stitky();ruch(6000);
-  hlas('Tvůj tip: '+km+' km od Litomyšle, směr '+smer(p)+'.')}
+  nastav('tip');uTipu();stitky();ruch(6000);
+  tlac.style.animation='none';void tlac.offsetWidth;tlac.style.animation='';
+  hlas('Tvůj tip: '+km+' km od Litomyšle, směr '+smer(p)+'. Pusť balónky Enterem nebo tlačítkem.')}
 d.addEventListener('pointerdown',function(){zKlaves=false},true);
 d.addEventListener('keydown',function(){zKlaves=true},true);
 mapa.addEventListener('click',function(e){if(stav==='cekam'||stav==='tip')nastavTip(bod(e))});
-mapa.addEventListener('pointermove',function(e){if(e.pointerType!=='mouse'||(stav!=='cekam'&&stav!=='tip'))return;var p=bod(e),b=hranice(),q=doPx(p,b),w;
+/* cara za mysi jen pred tipem; po nem by to vypadalo, ze se porad jen vybira */
+mapa.addEventListener('pointermove',function(e){if(e.pointerType!=='mouse'||stav!=='cekam')return;var p=bod(e),b=hranice(),q=doPx(p,b),w;
   usek(duchC,S,p);ukaz(duchC,true);move(duchG,p[0],p[1]);chipT(duchK,Math.round(hav(START,ll(p)))+N+'km');w=duchK._w*u/2+4;
   duchK.setAttribute('transform','translate('+((omez(q[0],w,mapa.clientWidth-w)-q[0])/u).toFixed(1)+' '+(q[1]<36*u?24:-20)+')');ukaz(duchG,true)});
 mapa.addEventListener('pointerleave',function(){ukaz(duchC,false);ukaz(duchG,false)});
