@@ -13,7 +13,7 @@
 <meta name="twitter:image" content="https://gympl-litomysl.cz/assets/sdileni.jpg">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="cs_CZ">
-<meta property="og:site_name" content="Gympl v Litomyšli, neoficiální stránka">
+<meta property="og:site_name" content="Gympl Litomyšl, neoficiální stránka">
 <meta property="og:title" content="Kde přistály tři balónky? Zkus porazit umělou inteligenci.">
 <meta property="og:description" content="Třináctiletý Dan z litomyšlského gymplu pod ně pověsil hodinky s GPS. Tipni si na mapě. Neoficiální stránka.">
 <meta property="og:image:width" content="1200">
@@ -22,7 +22,7 @@
 <meta name="twitter:title" content="Kde přistály tři balónky? Zkus porazit umělou inteligenci.">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
-{"@type":"WebSite","@id":"https://gympl-litomysl.cz/#web","url":"https://gympl-litomysl.cz/","name":"Gympl v Litomyšli","alternateName":"Gympl Litomyšl","inLanguage":"cs","description":"Neoficiální stránka o Gymnáziu Aloise Jiráska v Litomyšli."},
+{"@type":"WebSite","@id":"https://gympl-litomysl.cz/#web","url":"https://gympl-litomysl.cz/","name":"Gympl Litomyšl","alternateName":"Gympl v Litomyšli","inLanguage":"cs","description":"Neoficiální stránka o Gymnáziu Aloise Jiráska v Litomyšli."},
 {"@type":"WebPage","@id":"https://gympl-litomysl.cz/#stranka","url":"https://gympl-litomysl.cz/","name":"Gympl Litomyšl: kam odsud doletíš?","inLanguage":"cs","isPartOf":{"@id":"https://gympl-litomysl.cz/#web"},"about":{"@id":"https://gympl-litomysl.cz/#skola"},"primaryImageOfPage":"https://gympl-litomysl.cz/assets/sdileni.jpg","description":"Neoficiální stránka o gymplu v Litomyšli: hra s balónky a GPS, školní projekty, výměna na Tchaj-wanu, planetky pojmenované po studentech a termíny pro uchazeče."},
 {"@type":"HighSchool","@id":"https://gympl-litomysl.cz/#skola","name":"Gymnázium Aloise Jiráska v Litomyšli","alternateName":["Gymnázium Aloise Jiráska Litomyšl","gympl Litomyšl"],"url":"https://www.glit.cz/","sameAs":["https://www.glit.cz/","https://cs.wikipedia.org/wiki/Gymn%C3%A1zium_Aloise_Jir%C3%A1ska"],"address":{"@type":"PostalAddress","streetAddress":"T. G. Masaryka 590","addressLocality":"Litomyšl","addressCountry":"CZ"}},
 {"@type":"VideoObject","name":"Balónky s GPS","description":"Školní projekt ze sekundy: tři balónky z Litomyšle nesou hodinky s GPS. Dan si sám počítal, jak rychle balónky stoupají a kam je zanese vítr.","thumbnailUrl":"https://gympl-litomysl.cz/assets/balonky-nebe.webp","embedUrl":"https://www.youtube-nocookie.com/embed/g6YxDz-zYNs","url":"https://www.youtube.com/watch?v=g6YxDz-zYNs","duration":"PT4M","inLanguage":"cs"},
@@ -682,6 +682,7 @@ p,li,figcaption{text-wrap:pretty}.pata strong{text-wrap:balance}
 /* tablet na vysku: bez diry nad pokynem a volbami; napoveda klaves nepresahuje do listy */
 @media (min-width:40rem) and (max-width:61.9rem) and (min-height:31rem){.start,.ticho-dole{margin-top:.5rem}}
 @media (min-width:62rem){.klavesy{top:3.6rem}}
+.ticho-t .t2{display:block}
 </style>
 </head>
 <body>
@@ -701,7 +702,7 @@ p,li,figcaption{text-wrap:pretty}.pata strong{text-wrap:balance}
 </svg>
 
 <header class="lista">
-  <a class="znacka" href="#hra"><svg aria-hidden="true"><use href="#balonky"/></svg><span>Gympl v&nbsp;Litomyšli<small>neoficiální stránka</small></span></a>
+  <a class="znacka" href="#hra"><svg aria-hidden="true"><use href="#balonky"/></svg><span>Gympl Litomyšl<small>neoficiální stránka</small></span></a>
   <nav aria-label="Rychlé odkazy">
     <a class="lista-odkaz" href="#rodice">Pro rodiče</a>
     <a class="lista-odkaz" id="prouzek" href="#prijd">Přijď se podívat</a>
@@ -729,7 +730,7 @@ p,li,figcaption{text-wrap:pretty}.pata strong{text-wrap:balance}
       <g id="vrstva"></g>
     </svg>
     <button class="foto-tl" id="foto-tl" type="button" hidden aria-label="Zvětšit fotku z místa přistání"></button>
-    <p class="hodiny" id="hodiny" aria-hidden="true">10<i>.</i>31</p>
+    <p class="hodiny" id="hodiny" aria-hidden="true">10<i>:</i>31</p>
     <p class="hud" aria-hidden="true"><b id="hud">0</b><span>km</span></p>
     <p class="klavesy" aria-hidden="true">Šipky posouvají tip, Enter pouští balónky.</p>
   </div>
@@ -737,7 +738,7 @@ p,li,figcaption{text-wrap:pretty}.pata strong{text-wrap:balance}
   <div class="hra-dole">
     <div class="pred">
       <p class="kam-info">Kamarádův tip uvidíš po přistání.</p>
-      <p class="uvod">Třináctiletý Dan z&nbsp;litomyšlského gymplu pod ně pověsil hodinky s&nbsp;GPS. <span class="jen-js">Tipni si na&nbsp;mapě a&nbsp;zkus porazit jeho i&nbsp;umělou&nbsp;inteligenci.</span></p>
+      <p class="uvod">Byl to školní pokus. Třináctiletý Dan pustil balónky s&nbsp;GPS a&nbsp;před startem tipoval, kde přistanou. Umělá inteligence taky. <span class="jen-js">Teď&nbsp;ty.</span></p>
       <p class="napoveda"><svg class="sip" aria-hidden="true"><use href="#sip"/></svg>Silný vítr hnal balónky na&nbsp;jihovýchod.</p>
       <div class="start jen-js">
         <p class="pokyn" aria-hidden="true"><span><span class="prst">Klepni</span><span class="mys">Klikni</span> do mapy</span></p>
@@ -746,8 +747,8 @@ p,li,figcaption{text-wrap:pretty}.pata strong{text-wrap:balance}
       <noscript><p class="uvod"><strong>V&nbsp;lese u&nbsp;Zlína, 118&nbsp;km od Litomyšle.</strong> Letěly něco přes dvě hodiny. Dan se spletl o&nbsp;88&nbsp;km, umělá inteligence o&nbsp;107&nbsp;km.</p></noscript>
     </div>
     <div class="ticho" id="ticho">
-      <p class="ticho-n">Tečka se nehýbe.</p>
-      <p class="ticho-t">Poslední nová poloha je z&nbsp;10.31: letí <b>43&nbsp;km/h</b>. <span class="t2">AI píše Danovi: nejspíš přistály.</span></p>
+      <p class="ticho-n">GPS mlčí.</p>
+      <p class="ticho-t">Tady byly v&nbsp;10:31 a&nbsp;letěly <b>43&nbsp;km/h</b>. Pak&nbsp;nic. <span class="t2">AI píše Danovi: nejspíš přistály.</span></p>
       <div class="ticho-dole t2">
         <p class="ticho-o">Přistály, nebo letí?</p>
         <div class="ticho-akce">
@@ -757,16 +758,16 @@ p,li,figcaption{text-wrap:pretty}.pata strong{text-wrap:balance}
       </div>
     </div>
     <div class="ozvaly" id="ozvaly">
-      <p class="oz-1"><strong>Byly o&nbsp;32&nbsp;km&nbsp;dál.</strong> V&nbsp;10.31 letěly 43&nbsp;km/h. A&nbsp;letěly&nbsp;dál.</p>
-      <p class="oz-2" data-volba="pristaly" hidden>Nevadí, AI naletěla taky.</p>
+      <p class="oz-1"><strong>Pořád letí!</strong> Jen GPS mlčela. Ozvala se až o&nbsp;32&nbsp;km&nbsp;dál.</p>
+      <p class="oz-2" data-volba="pristaly" hidden>Nevadí, spletla se i&nbsp;AI.</p>
       <p class="oz-2" data-volba="leti" hidden>Správně. AI naletěla.</p>
     </div>
     <div class="po">
       <p class="verdikt" id="verdikt"></p>
-      <div class="chyby-hlava"><p id="chyby-n">O&nbsp;kolik kilometrů vedle</p><button class="odkaz" id="znovu" type="button">Zkusit znovu</button></div>
+      <div class="chyby-hlava"><p id="chyby-n">O&nbsp;kolik se kdo spletl</p><button class="odkaz" id="znovu" type="button">Zkusit znovu</button></div>
       <ol class="chyby" id="chyby" aria-labelledby="chyby-n"></ol>
       <div class="po-akce">
-        <a class="tl" href="#projekty">Byl to školní projekt</a>
+        <a class="tl" href="#projekty">Jak to Dan udělal</a>
         <button class="tl tl-duch" id="poslat" type="button">Poslat kamarádovi</button>
       </div>
       <p class="po-odkaz"><span id="prvni-tip"></span><button class="odkaz" id="kopirovat" type="button">Kopírovat odkaz</button></p>
@@ -1035,7 +1036,7 @@ var TERMINY=[
   {plati_do:'2027-01-20',text:'*Den otevřených dveří*, středa 20. ledna 2027. Prohlídky v 10, 13, 14, 15 a 16 hodin. K tomu workshopy v odborných učebnách. Zaregistruj\u00a0se\u00a0předem.',odkaz:'https://www.glit.cz/pro-uchazece/#den-otevrenych-dveri',tlacitko:'Registrace na webu školy',nahore:'Den otevřených dveří 20. 1.',kratce:'Prohlídky 20. 1.',udalost:{nazev:'Den otevřených dveří',od:'2027-01-20T10:00:00+01:00',do:'2027-01-20'}},
   {plati_do:'2027-02-22',text:'*Přihlášky* od 1. do 22. února 2027.',nahore:'Přihlášky do 22. února',kratce:'Přihlášky'},
   {plati_do:'2027-02-22',text:'*Přípravný kurz zdarma* pro ty, kdo se hlásí na tenhle gympl: středy 3., 10., 24. a 31. března od 14 hodin. Přihlas se do 22. února.',odkaz:'https://www.glit.cz/pro-uchazece/#pripravne-kurzy',odkazText:'Přihláška na kurz'},
-  {plati_do:'2027-03-03',text:'*Zkoušky nanečisto zdarma*, středa 17. března od 12.30. Přihlas se do 3. března.',odkaz:'https://www.glit.cz/pro-uchazece/#pripravne-kurzy',odkazText:'Přihláška nanečisto',nahore:'Nanečisto 17. března',kratce:'Nanečisto 17. 3.'},
+  {plati_do:'2027-03-03',text:'*Zkoušky nanečisto zdarma*, středa 17. března od 12:30. Přihlas se do 3. března.',odkaz:'https://www.glit.cz/pro-uchazece/#pripravne-kurzy',odkazText:'Přihláška nanečisto',nahore:'Nanečisto 17. března',kratce:'Nanečisto 17. 3.'},
   {plati_do:'2027-04-15',text:'*Přijímačky*',radky:[{plati_do:'2027-04-13',text:'Po 9. třídě: 12. a 13. dubna 2027'},{plati_do:'2027-04-15',text:'Po 5. třídě: 14. a 15. dubna 2027'}],nahore:'Přijímačky v dubnu',kratce:'Přijímačky'}
 ];
 
@@ -1181,6 +1182,8 @@ function prekazky(b){var st=doPx(S,b),zak=[[st[0]-95*u,st[1]-13*u,st[0]+13*u,st[
   if(stav==='vysledek'){var q1=doPx(PD,b),q2=doPx(PA,b);zak.push([q1[0]-11*u,q1[1]-28*u,q1[0]+46*u,q1[1]+11*u],[q2[0]-38*u,q2[1]-9*u,q2[0]+10*u,q2[1]+30*u]);
     if(fotoPx)zak.push([fotoPx[0]-fotoPx[2],fotoPx[1]-fotoPx[2],fotoPx[0]+fotoPx[2],fotoPx[1]+fotoPx[2]]);
     T.slice(1,-1).forEach(function(p){okoli(p,7*u)});okoli(C,13*u)}
+  /* v tichu nesmi stitek Ty zakryt tecku ani misto, kam preskoci */
+  if(stav==='ticho'||stav==='ozvaly'){okoli(T[3],16*u);okoli(T[4],16*u)}
   if(stav==='tip'&&tlRam)zak.push(tlRam,tlRam,tlRam);
   return zak}
 /* kamaraduv tip: znacka, a kdyz lezi mimo vyrez mapy, stitek u okraje se sipkou spravnym smerem */
@@ -1274,29 +1277,29 @@ function pustit(){if(stav!=='tip')return;
   else letUsek(0,1,4600,function(t){return Math.min(t/.18,(1-t)/.14)},konec)}
 
 /* ===== ticho: hodinky 35 minut hlasi stejne misto ===== */
-function cas(m){hodiny.innerHTML=Math.floor(m/60)+'<i>.</i>'+('0'+m%60).slice(-2)}
+function cas(m){hodiny.innerHTML=Math.floor(m/60)+'<i>:</i>'+('0'+m%60).slice(-2)}
 function ticho(){nastav('ticho');clearTimeout(klidT);mapa.classList.add('klid','ztichlo');hra.classList.add('hod');cas(631);hud.textContent=KM3;
-  balH.setAttribute('class','zmiz');move(tichoG,T[3][0],T[3][1]);karta();hlas('Tečka se nehýbe. Poslední nová poloha je z 10.31: letí 43 km/h.');
+  balH.setAttribute('class','zmiz');move(tichoG,T[3][0],T[3][1]);stitky();karta();hlas('GPS mlčí. Tady byly v 10:31 a letěly 43 km/h. Pak nic.');
   cekej(RM.matches?0:360,function(){ukaz(balG,false);ukaz(tichoG,true)});
   /* Volby jsou tam, kde bylo tlacitko startu. Prvnich 0,9 s se klepnuti nepocita, aby je nezvolil druhy dotyk urceny startu. */
   function volba(){hra.classList.add('volba');ostraOd=Date.now()+900;cekej(900,function(){hra.classList.add('ostra')});karta();
-    hlas('Tečka se nehýbe. Poslední nová poloha je z 10.31: letí 43 km/h. Je 11.05. AI píše Danovi: nejspíš přistály. Přistály, nebo letí?');
+    hlas('GPS mlčí. Tady byly v 10:31 a letěly 43 km/h. Pak nic. Je 11:05. AI píše Danovi: nejspíš přistály. Přistály, nebo letí?');
     if(zKlaves)$('pristaly').focus({preventScroll:true})}
   if(RM.matches){cas(665);volba();return}
   /* hodiny probehnou 10.31 az 11.05 za dve a pul vteriny: je videt, ze stranka zije */
   var t0=0;raf=requestAnimationFrame(function krok(ted){if(!t0)t0=ted;var t=Math.min(1,(ted-t0)/2500);cas(631+Math.round(34*t));
     if(t<1)raf=requestAnimationFrame(krok);else volba()})}
 function zvol(v){if(stav!=='ticho'||!hra.classList.contains('volba')||Date.now()<ostraOd)return;hra.classList.remove('volba','ostra');nastav('ozvaly');cas(666);volbaV=v;
-  var ai=v==='pristaly'?'Nevadí, AI naletěla taky.':'Správně. AI naletěla.';
-  [].forEach.call(d.querySelectorAll('.oz-2'),function(e){e.hidden=e.getAttribute('data-volba')!==v});aiVeta.textContent=v==='pristaly'?'AI naletěla taky.':'AI naletěla, ty ne.';
-  hlas('Byly o 32 km dál. V 10.31 letěly 43 km/h. A letěly dál. '+ai);
+  var ai=v==='pristaly'?'Nevadí, spletla se i AI.':'Správně. AI naletěla.';
+  [].forEach.call(d.querySelectorAll('.oz-2'),function(e){e.hidden=e.getAttribute('data-volba')!==v});
+  hlas('Pořád letí! Jen GPS mlčela. Ozvala se až o 32 km dál. '+ai);
   /* cas pristani v datech letu neni, proto hodiny po 11.06 zmizi */
   function dolet(){ukaz(tichoG,false);balH.setAttribute('class','');ukaz(balG,true);mapa.classList.remove('ztichlo');hra.classList.remove('hod');ruch(0)}
   if(RM.matches){letStav(E4,1);hud.textContent=KM4;move(tichoG,T[4][0],T[4][1]);cekej(4200,function(){dolet();letStav(1,0);konec()});return}
   /* cara dozene 32 km, tecka preskoci, pak se vrati balonky i vitr */
   ukaz(balG,false);
   letUsek(E3,E4,560,function(){return 1},function(){hud.textContent=KM4;move(tichoG,T[4][0],T[4][1]);znovuPop(tichoIn);
-    cekej(1900,function(){dolet();letUsek(E4,1,2700,function(t){return (1-t)/.3},konec)})})}
+    cekej(3000,function(){dolet();letUsek(E4,1,2700,function(t){return (1-t)/.3},konec)})})}
 /* po otoceni telefonu behem ticha jemne vratit hru do vyhledu; pri rolovani se nedeje nic */
 var mqO=window.matchMedia('(orientation:portrait)');
 function otoceno(){if(stav!=='ticho'&&stav!=='ozvaly')return;setTimeout(function(){var r=hra.getBoundingClientRect();
@@ -1341,7 +1344,7 @@ function konec(){nastav('vysledek');mapa.classList.remove('ztichlo');hra.classLi
   var v=!poprve?'Napodruhé už to víš. Poprvé to bylo'+N+prvni.ch+N+'km.':ch<=3?'Podezřele přesné. Fakt poprvé?':kdoVyhral(ch,radky);
   verdikt.textContent=v;odpoved.setAttribute('aria-hidden','false');
   prvniTipP.textContent=poprve?'':'Posílá se tvůj první tip: '+prvni.ch+N+'km.';
-  hlas('V lese u Zlína, 118 km od Litomyšle. Letěly něco přes dvě hodiny. '+v+' O kolik kilometrů vedle: '+radky.map(function(r){return r.m+'. '+r.n+' '+r.v+' km'}).join(', ')+'.')}
+  hlas('V lese u Zlína, 118 km od Litomyšle. Letěly něco přes dvě hodiny. '+v+' O kolik se kdo spletl: '+radky.map(function(r){return r.m+'. '+r.n+' '+r.v+' km'}).join(', ')+'.')}
 fotoTl.addEventListener('click',function(e){e.stopPropagation();if(otevriFoto)otevriFoto()});
 
 /* Poslat kamaradovi: v odkazu je zamceny tip z prvniho pokusu, vysledek se neprozradi.
