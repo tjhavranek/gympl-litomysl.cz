@@ -31,7 +31,7 @@ Odkazy na zdroje jsou u každého faktu na stránce https://gympl-litomysl.cz/fa
 - V letech 2016 až 2024 vyšlo v mezinárodních fyzikálních časopisech pět článků, na kterých se s učitelem fyziky pokaždé podílel jiný student: o padající kočce, provázaných fotonech, ploché Zemi, hokejkách a chemtrails. (Zdroj: European Journal of Physics 2016 a 2018; Physics Education 2018, 2023 a 2024)
 - V letech 2006 až 2026 se každý rok aspoň jedna práce odsud umístila v celostátním kole středoškolské odborné činnosti. Dohromady jich bylo 66 a dvě z nich, v letech 2011 a 2019, svůj obor vyhrály. (Zdroj: Přehled školy 2006–2026; výsledkové listiny SOČ)
 - Tři studenti postavili osmikolového robota EiMSA a v roce 2009 s ním v Nevadě dostali na světové soutěži Intel ISEF první cenu za týmový projekt z elektrotechniky a strojírenství. (Zdroj: Aktualita školy, 19. 5. 2009; Society for Science, seznam cen ISEF 2009 (s. 27))
-- Po autorech robota a po studentovi, který na ISEF v roce 2011 získal druhou cenu v informatice, se jmenují čtyři planetky mezi Marsem a Jupiterem: Bubenicek, Jankral, Votroubek a Filipnaiser. (Zdroj: NASA/JPL, katalog malých těles (25613, 25614, 25615, 28276))
+- Po autorech robota a po studentovi, který na ISEF v roce 2011 získal druhou cenu v informatice, se jmenují čtyři planetky mezi Marsem a Jupiterem: Bubenicek, Jankral, Votroubek a Filipnaiser. Všichni čtyři jsou v katalogu uvedeni jako studenti zdejšího gymnázia. (Zdroj: NASA/JPL, katalog malých těles (25613, 25614, 25615, 28276))
 - V čínských vědeckých soutěžích získali zdejší studenti jednu zlatou medaili (2016) a čtyři stříbrné (dvě v roce 2017, po jedné v letech 2023 a 2024). (Zdroj: Web školy, Věda a technika; ČSVTS, přehled studentů 2014–2026)
 - Třeťák v roce 2022 zkoumal, jak ovládat robotické rameno mozkovými signály, a v celostátním kole SOČ s tím byl sedmý v elektrotechnice. (Zdroj: SOČ, výsledková listina 2021/22 (s. 52))
 - Septimán si postavil vlastní šestnáctibitový počítač a v roce 2025 se s ním na krajském Festivalu vědy a techniky dělil o první místo v technických vědách. (Zdroj: Výroční zpráva 2024/25 (s. 44); aktualita školy, 7. 10. 2025; Krajský festival vědy a techniky, výsledky 2025)
@@ -49,7 +49,7 @@ Odkazy na zdroje jsou u každého faktu na stránce https://gympl-litomysl.cz/fa
 - Student oceněný v roce 2025 zkoumal zaniklou ves Královec a s odborníky tam udělal i archeologický průzkum. (Zdroj: Výroční zpráva 2024/25 (s. 20))
 - V českém finále dějepisné soutěže EUSTORY skončili zdejší studenti v roce 2022 druzí, v roce 2024 vyhráli kategorii odborných prací a v roce 2026 v ní byli druzí. (Zdroj: Moderní dějiny, 20. 11. 2026; Moderní dějiny, výsledky XV. ročníku; aktuality školy 2022 a 2024)
 - Kvintán se ve školním kole Filosofické olympiády 2026 dělil o první místo mezi zhruba 1 450 studenty ze 103 škol. (Zdroj: Aktualita školy, 18. 3. 2026)
-- V prvních dvou ročnících vyššího gymnázia si vybíráš hudebku, nebo výtvarku, a závěrečná díla výtvarníků visí v aule a potom v zámeckém infocentru. (Zdroj: Výroční zpráva 2025/26 (s. 70); web školy, Estetická výchova)
+- V prvních dvou ročnících vyššího gymnázia si vybíráš hudebku, nebo výtvarku. Závěrečná díla výtvarníků visí v aule a potom v zámeckém infocentru. (Zdroj: Výroční zpráva 2025/26 (s. 70); web školy, Estetická výchova)
 - Septimu provedly v červnu 2026 ateliérem sochaře Olbrama Zoubka jeho dvě dcery. (Zdroj: Aktualita školy, 10. 6. 2026)
 - V listopadu 2026 poslouchalo 22 studentů v pražském Rudolfinu Prokofjeva a hned další den vidělo 40 studentů v Brně Bídníky. (Zdroj: Aktuality školy, 17. a 18. 11. 2026)
 
@@ -92,7 +92,7 @@ Odkazy na zdroje jsou u každého faktu na stránce https://gympl-litomysl.cz/fa
 
 - Ze 179 primánů a prváků, kteří dokončili školní rok 2023/24, 2024/25 nebo 2025/26, prospěli všichni. (Zdroj: Výroční zprávy 2023/24 (s. 21), 2024/25 (s. 18) a 2025/26 (s. 18))
 - Druhý den školy v září 2026 odjeli primáni a prváci na tři dny do Horního Jelení, kde měli bazén a večer táborák. (Zdroj: Aktualita školy, 8. 10. 2026)
-- Školní psycholožka učila v prosinci 2025 primány a prváky, jak se učit, a na podzim 2026 má ve škole konzultace každou druhou středu. (Zdroj: Výroční zpráva 2025/26 (s. 87); web školy, Školní psycholog)
+- Školní psycholožka učila v prosinci 2025 primány a prváky, jak se učit, a na podzim 2026 měla ve škole konzultace každou druhou středu. (Zdroj: Výroční zpráva 2025/26 (s. 87); web školy, Školní psycholog)
 - Než si druháci v roce 2026 vybrali čtyři semináře z patnácti, měli workshop o povoláních a mohli to probrat se školní psycholožkou. (Zdroj: Výroční zpráva 2025/26 (s. 81 a 87); web školy, Semináře)
 - Ve škole je dvanáct tříd po zhruba 30 studentech a na jazyky se dělí. (Zdroj: Výroční zpráva 2025/26 (s. 4))
 - Na adaptačním kurzu v září 2026 se nové třídy seznamovaly i při týmové hře pragolf, tedy pravěkém golfu. (Zdroj: Aktualita školy, 8. 10. 2026)
@@ -101,7 +101,7 @@ Odkazy na zdroje jsou u každého faktu na stránce https://gympl-litomysl.cz/fa
 ## Budova a historie
 
 - Školu založila v roce 1640 Frebonie z Pernštejna, když do Litomyšle pozvala piaristy, a učit se začalo v roce 1644. (Zdroj: Aktualita školy, 26. 6. 2015; web školy, Dějiny)
-- Dnešní budova z roku 1923 byla podle školy první novostavbou střední školy v Československu. (Zdroj: Český rozhlas Pardubice, 1. 2. 2020; Školní vzdělávací program (s. 9))
+- Dnešní budova z roku 1923 byla podle školy první novostavbou střední školy v Československu. (Zdroj: Český rozhlas Pardubice, 1. 2. 2020; školní vzdělávací program (s. 9))
 - Ve vykonstruovaném procesu Stříteský a spol. odsoudil komunistický soud v říjnu 1950 na víc než 220 let vězení dohromady 24 lidí, mezi nimi i zdejší gymnazisty. (Zdroj: M. Boštík, Monstrproces Stříteský a spol. (úvod); Seznam Zprávy, 15. 11. 2025; Český rozhlas Pardubice)
 - Alois Jirásek tu v 19. století učil dějepis, zeměpis a češtinu a o litomyšlských studentech napsal Filosofskou historii. (Zdroj: Český rozhlas Pardubice, 1. 2. 2020; město Litomyšl, Osobnosti)
 - Zdejší učitel Florus Stašek pořídil v roce 1840 jednu z nejstarších dochovaných českých fotografií. (Zdroj: Národní muzeum, Zrcátka s pamětí (2024); Český rozhlas Pardubice)
@@ -111,6 +111,6 @@ Odkazy na zdroje jsou u každého faktu na stránce https://gympl-litomysl.cz/fa
 ## Balónky s GPS a film o Litomyšli
 
 - Tři balónky s hodinkami s GPS přistály při třetím letu 21. listopadu 2026 asi po dvou hodinách a osmi minutách v lese u Zlína, 118 km vzdušnou čarou od Litomyšle. Jeden ze tří balónků praskl. Dan se v odhadu místa spletl o 88 km, umělá inteligence o 107 km. Mimo soutěž si AI tipla ještě jednou a spletla se o 87 km. (Zdroj: Komentář Syn proti umělé inteligenci: kam doletí balónky s GPS?; fotka z místa přistání)
-- Tečka na mapě se při tom letu přes půl hodiny nehnula a umělá inteligence psala, že balónky nejspíš přistály. Podle záznamu z hodinek přišla poslední poloha v 10.31 při rychlosti 43 km/h a další v 11.06 o 32 km dál. (Zdroj: Komentář Syn proti umělé inteligenci: kam doletí balónky s GPS?; časy a rychlost ze záznamu hodinek, který není veřejný)
+- Tečka na mapě se při tom letu přes půl hodiny nehnula a umělá inteligence psala, že balónky nejspíš přistály. Podle záznamu z hodinek přišla poslední poloha v 10:31 při rychlosti 43 km/h a další v 11:06 o 32 km dál. (Zdroj: Komentář Syn proti umělé inteligenci: kam doletí balónky s GPS?; časy a rychlost ze záznamu hodinek, který není veřejný)
 - Dan si předem zkoušel a počítal, jak rychle balónky stoupají a kam je zanese vítr. Ze čtyř letů byl dvakrát blíž on a dvakrát umělá inteligence. Při prvním letu jeden balónek praskl a zbylé dva snesly hodinky dolů jako padák. Hodinky ze čtvrtého letu se zatím nenašly. Projekt je přihlášený do soutěže AMAVET. (Zdroj: Komentář Syn proti umělé inteligenci: kam doletí balónky s GPS?)
 - Film Tisíc let Litomyšle ve 3D ukazuje, jak z několika chalup u Loučné vyrostlo město: požár hradu, příchod Švédů i srpen 1968. Dan ho vymyslel a s pomocí AI postavil v počítači. (Zdroj: Film na YouTube a jeho popis, kanál @SkolniSpeedrun)

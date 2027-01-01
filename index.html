@@ -231,6 +231,8 @@ img{max-width:100%;height:auto}
 .foto-tl{position:absolute;z-index:4;padding:0;border:0;border-radius:50%;background:none;cursor:zoom-in}
 .foto-tl:focus-visible{outline:3px solid var(--dres);outline-offset:3px;border-radius:50%}
 .kam-sip{fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.kam-l{animation:zjev .3s .75s both}
+@keyframes zjev{from{opacity:0}}
 .dal{display:none}
 
 .hra-dole{grid-area:dole;display:grid;padding:.6rem var(--pad) .8rem}
@@ -691,6 +693,9 @@ p,li,figcaption{text-wrap:pretty}.pata strong{text-wrap:balance}
 @media (min-width:62rem){.hra{max-height:100vw}}
 /* zvetsene pismo v telefonu */
 @media (max-width:39.9rem){.tz-text .tz-velke,.kv-uvod b{white-space:normal}.znacka{min-width:0}.znacka svg{flex:0 1 1.4rem;min-width:0}}
+/* zvetsene pismo: zahlavi se zastavi drive, nez do sebe narazi */
+@media (max-width:39.9rem){.znacka{font-size:min(1.2rem,5.9vw)}.znacka small{font-size:min(.75rem,3.7vw)}.lista-odkaz{font-size:min(.8125rem,4vw)}}
+@media (max-width:21.9rem){.znacka{font-size:min(1.08rem,5.9vw)}.znacka small{font-size:min(.6875rem,3.7vw)}.lista-odkaz{font-size:min(.75rem,4vw)}}
 /* hrajici video na telefonu nalezato */
 @media (orientation:landscape) and (max-height:30rem) and (max-width:61.9rem){div.video{width:min(100%,calc((100svh - 1rem)*16/9));margin-inline:auto}}
 /* starsi Safari bez <dialog> a aspect-ratio */
@@ -913,7 +918,7 @@ p,li,figcaption{text-wrap:pretty}.pata strong{text-wrap:balance}
         <li class="t-nej">
           <b>Stovky milionů&nbsp;km</b>
           <h3>Čtyři planetky se&nbsp;jmenují po&nbsp;studentech</h3>
-          <p>Obíhají mezi Marsem a&nbsp;Jupiterem. Tři mají jména studentů litomyšlského gymplu, kteří postavili robota a&nbsp;v&nbsp;roce 2009 s&nbsp;ním v&nbsp;Americe dostali na světové soutěži Intel ISEF první cenu za týmový projekt z&nbsp;elektrotechniky a&nbsp;strojírenství. Čtvrtá se jmenuje po studentovi, který tam v&nbsp;roce 2011 získal druhou cenu v&nbsp;informatice.</p>
+          <p>Všichni čtyři chodili na litomyšlský gympl. Tři postavili robota a&nbsp;v&nbsp;roce 2009 s&nbsp;ním v&nbsp;Americe dostali na světové soutěži Intel ISEF první cenu za týmový projekt z&nbsp;elektrotechniky a&nbsp;strojírenství. Čtvrtý tam o&nbsp;dva roky později získal druhou cenu v&nbsp;informatice. Planetky obíhají mezi Marsem a&nbsp;Jupiterem.</p>
         </li>
       </ol>
       <p class="pas-nasa" id="pas-nasa">Najdeš je v&nbsp;katalogu NASA:</p>
@@ -984,7 +989,7 @@ p,li,figcaption{text-wrap:pretty}.pata strong{text-wrap:balance}
   <div class="w rd-g">
     <div class="rd-nadpis"><h2 id="h-rodice">Pro rodiče</h2><a class="rd-terminy" href="#prijd">Termíny a&nbsp;přihlášky</a></div>
     <div class="rd-vlevo">
-      <p class="rd-hlavni"><b>159 ze&nbsp;167</b> absolventů z&nbsp;let 2024 až 2026 přijali na vysokou školu, 17&nbsp;z&nbsp;nich na lékařské fakulty a&nbsp;27 na techniku.</p>
+      <p class="rd-hlavni"><b>159 ze&nbsp;167</b> absolventů z&nbsp;let 2024 až 2026, u&nbsp;kterých škola uvádí, kam šli, přijali na vysokou školu, 17&nbsp;z&nbsp;nich na lékařské fakulty a&nbsp;27&nbsp;na&nbsp;techniku.</p>
       <p class="zdroje"><a class="tl tl-ink" href="fakta.html">Všechna fakta a&nbsp;zdroje</a></p>
     </div>
     <div class="rd-vpravo">
@@ -1161,12 +1166,13 @@ var fotoG=px(0,0),fotoIn=s('g',{},fotoG),fotoI=s('image',{'clip-path':'url(#kruh
 var danG=px(PD[0],PD[1]),danIn=s('g',{},danG);s('rect',{'class':'pin-dan',x:-6.5,y:-6.5,width:13,height:13,transform:'rotate(45)'},danIn);chip(danIn,'Dan','chip-dan',24,-15);
 var aiG=px(PA[0],PA[1]),aiIn=s('g',{},aiG);s('rect',{'class':'pin-ai',x:-5.5,y:-5.5,width:11,height:11},aiIn);chip(aiIn,'AI','chip-ai',-20,17);
 var kamG=px(0,0),kamIn=s('g',{},kamG),kamPin=s('circle',{'class':'pin-kam',r:6.5},kamIn),kamCh=chip(kamIn,'Kamarád','chip-km',0,-22),kamSip=s('path',{'class':'kam-sip',d:'M-6 0H5M1-4l4 4-4 4'},kamCh);
+var kamL=cara('kam-l',1.6,null);vrstva.insertBefore(kamL,gMesta);
 var tipG=px(0,0),tipIn=s('g',{},tipG);s('circle',{'class':'pin-v',r:8.5},tipIn);s('circle',{'class':'pin-s',r:2.8},tipIn);var tipCh=chip(tipIn,'Ty','',0,-23);
 /* balonky */
 var balG=px(S[0],S[1]),stin=s('ellipse',{'class':'stin',rx:15,ry:11,opacity:0},balG),balIn=s('g',{transform:'scale(.95)'},balG),balH=s('g',{'class':'houp'},balIn);
 s('use',{href:'#balonky',x:-21,y:-21,width:42,height:42},balH);
 
-var vysl=[duchC,duchG,tipC,tipKG,tichoG,cilG,chC,fotoC,fotoG,danG,aiG,kamG,tipG].concat(gps);
+var vysl=[duchC,duchG,tipC,tipKG,tichoG,cilG,chC,fotoC,fotoG,danG,aiG,kamG,kamL,tipG].concat(gps);
 function uklid(){vysl.forEach(function(e){ukaz(e,false)})}
 uklid();
 
@@ -1192,7 +1198,7 @@ function usad(ch,bod,zak,b,stred,dal){var w0=mapa.clientWidth,h0=mapa.clientHeig
     sk+=1e4*(Math.max(0,4-o[0])+Math.max(0,4-o[1])+Math.max(0,o[2]-w0+4)+Math.max(0,o[3]-h0+4))+(dal||2.5)*Math.max(0,Math.hypot(q[0],q[1])-32);
     zak.forEach(function(z){if(kriz(j,z))sk+=2*(Math.min(j[2],z[2])-Math.max(j[0],z[0]))*(Math.min(j[3],z[3])-Math.max(j[1],z[1]))+120});
     if(sk<nej){nej=sk;vyber=q;r=o}});
-  ch.setAttribute('transform','translate('+vyber[0].toFixed(1)+' '+vyber[1].toFixed(1)+')');return r}
+  ch._q=vyber;ch.setAttribute('transform','translate('+vyber[0].toFixed(1)+' '+vyber[1].toFixed(1)+')');return r}
 function prekazky(b){var st=doPx(S,b),zak=[[st[0]-95*u,st[1]-13*u,st[0]+13*u,st[1]+13*u]];
   function okoli(p,r){var q=doPx(p,b);zak.push([q[0]-r,q[1]-r,q[0]+r,q[1]+r])}
   Array.prototype.forEach.call(gMesta.childNodes,function(g){if(g.style.display==='none')return;var q=doPx([g._x,g._y],b);zak.push([q[0]-5,q[1]-5,q[0]+5,q[1]+5]);
@@ -1213,7 +1219,15 @@ function kamUmisti(b){var vid=kamarad[0]>b.x0+9/k&&kamarad[0]<b.x1-9/k&&kamarad[
 function stitky(){if(!tip)return;var b=hranice(),zak=prekazky(b),t=doPx(tip,b),vid=false;
   if(stav==='vysledek'&&kamarad){vid=kamUmisti(b);if(vid){var q=doPx(kamarad,b);zak.push([q[0]-10*u,q[1]-10*u,q[0]+10*u,q[1]+10*u])}}
   var r=usad(tipCh,tip,zak,b,false,12);
-  if(stav==='vysledek'&&kamarad){zak.push(r,[t[0]-10*u,t[1]-10*u,t[0]+10*u,t[1]+10*u]);usad(kamCh,[kamG._x,kamG._y],zak,b,!vid)}}
+  if(stav==='vysledek'&&kamarad){zak.push(r,[t[0]-10*u,t[1]-10*u,t[0]+10*u,t[1]+10*u]);usad(kamCh,[kamG._x,kamG._y],zak,b,!vid);
+    /* stitek dal od znacky dostane spojnici, jako fotka k cili; kdyby cestou sla pres start, mesto, bod GPS, cizi znacku, stitek nebo fotku, ukazovala by na ne, tak radsi zadnou */
+    var q=kamCh._q,p=doPx(kamarad,b),l=Math.hypot(q[0],q[1])*u,dalko=vid&&Math.abs(q[1])>30,cizi=zak.slice(-2),i,x,y;
+    var pozor=function(m,x0,y0,x1,y1){var o=doPx(m,b);cizi.push([o[0]+x0*u,o[1]+y0*u,o[0]+x1*u,o[1]+y1*u])};
+    pozor(S,-95,-13,13,13);pozor(C,-13,-13,13,13);pozor(PD,-10,-10,10,10);pozor(PD,6,-26,42,-4);pozor(PA,-7,-7,7,7);pozor(PA,-34,6,-6,28);
+    T.slice(1,-1).forEach(function(m){pozor(m,-6,-6,6,6)});
+    Array.prototype.forEach.call(gMesta.childNodes,function(g){if(g.style.display!=='none')pozor([g._x,g._y],-6,-6,6,6)});
+    for(i=8*u;dalko&&i<l-11*u;i+=2){x=p[0]+q[0]*u*i/l;y=p[1]+q[1]*u*i/l;dalko=!(fotoPx&&Math.hypot(x-fotoPx[0],y-fotoPx[1])<fotoPx[2])&&!cizi.some(function(z){return kriz([x,y,x,y],z)})}
+    ukaz(kamL,dalko);if(dalko)usek(kamL,[kamG._x,kamG._y],[kamG._x+q[0]*u/k,kamG._y+q[1]*u/k])}}
 /* na pocitaci je text ticha u tecky v mape, ne v levem sloupci */
 var kartaMQ=window.matchMedia('(min-width:62rem)');
 function karta(){if(!kartaMQ.matches||(stav!=='ticho'&&stav!=='ozvaly'))return;
@@ -1322,7 +1336,9 @@ function zvol(v){if(stav!=='ticho'||!hra.classList.contains('volba')||Date.now()
     cekej(3000,function(){dolet();letUsek(E4,1,2700,function(t){return (1-t)/.3},konec)})})}
 /* po otoceni telefonu behem ticha jemne vratit hru do vyhledu; pri rolovani se nedeje nic */
 var mqO=window.matchMedia('(orientation:portrait)');
-function otoceno(){if(stav!=='ticho'&&stav!=='ozvaly')return;setTimeout(function(){var r=hra.getBoundingClientRect();
+/* kdo uz cte dal, toho otoceni telefonu nesmi vratit ke hre */
+var hraVidet=true;if(window.IntersectionObserver)new IntersectionObserver(function(z){hraVidet=z[z.length-1].intersectionRatio>=.3},{threshold:.3}).observe(hra);
+function otoceno(){if(!hraVidet||(stav!=='ticho'&&stav!=='ozvaly'))return;setTimeout(function(){var r=hra.getBoundingClientRect();
   if(Math.abs(r.top)>8)window.scrollTo({top:(window.pageYOffset||0)+r.top,behavior:RM.matches?'auto':'smooth'})},380)}
 if(mqO.addEventListener)mqO.addEventListener('change',otoceno);else if(mqO.addListener)mqO.addListener(otoceno);
 
@@ -1393,10 +1409,19 @@ function vlozit(kam,id,nazev){var f=d.createElement('iframe');f.src='https://www
 /* Pod otevrenym oknem se stranka neposouva; misto po posuvniku se doplni, aby obsah neposkocil.
    Otevreni prida krok do historie, takze Zpet v prohlizeci i na telefonu okno jen zavre. */
 function otevri(okno){okno._od=Date.now();koren.style.paddingRight=(window.innerWidth-koren.clientWidth)+'px';koren.classList.add('bez-rolovani');okno.showModal();
-  try{history.pushState({okno:okno.id},'')}catch(e){}}
+  vratY=window.pageYOffset;try{history.pushState({okno:okno.id},'')}catch(e){vratY=null}}
 function zavreno(okno){koren.classList.remove('bez-rolovani');koren.style.paddingRight='';
-  try{if(history.state&&history.state.okno===okno.id)history.back()}catch(e){}}
-window.addEventListener('popstate',function(){zastav();[kino,foto].forEach(function(o){if(o&&o.open)o.close()})});
+  try{if(history.state&&history.state.okno===okno.id){vratY=window.pageYOffset;history.back()}}catch(e){}}
+/* kdo prisel pres odkaz uvnitr stranky (#projekty), toho by navrat v historii po zavreni okna hodil na zacatek casti: vratit ho tam, kde cetl */
+var vratY=null;
+window.addEventListener('resize',function(){if(vratY!==null)vratY=window.pageYOffset});
+window.addEventListener('popstate',function(){var y=vratY;vratY=null;zastav();[kino,foto].forEach(function(o){if(o&&o.open)o.close()});
+  var zpet=function(){try{window.scrollTo({top:y,left:0,behavior:'instant'})}catch(e){window.scrollTo(0,y)}};
+  if(y!==null){zpet();requestAnimationFrame(zpet)}});
+/* Dvojklik: druhe klepnuti do pul vteriny na STEJNE misto displeje, ale na jiny odkaz, znamena, ze se pod prstem vymenil obsah (zavrene okno, rozjete rolovani). Zahodit. Klepnuti jinam, tlacitka a klavesnice (detail 0) projdou vzdycky. */
+var klikV=0,klikNa=null,klikX=0,klikY=0;
+d.addEventListener('click',function(e){var c=e.target.closest&&e.target.closest('a,button,dialog');if(!c||!e.detail)return;
+  if(c!==klikNa&&c.tagName==='A'&&Date.now()-klikV<500&&Math.hypot(e.clientX-klikX,e.clientY-klikY)<30){e.preventDefault();e.stopPropagation();return}klikV=Date.now();klikNa=c;klikX=e.clientX;klikY=e.clientY},true);
 d.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[data-yt]');if(!a||location.protocol==='file:')return;
   var id=a.getAttribute('data-yt'),nazev=a.getAttribute('data-nazev');
   if(a.hasAttribute('data-short')){if(!kino.showModal)return;e.preventDefault();zastav();ram.textContent='';vlozit(ram,id,nazev);otevri(kino)}
