@@ -5,13 +5,13 @@
 ### Co na stránce je
 
 - Hra: kde přistály tři balónky s hodinkami s GPS, které pustil třináctiletý Dan z litomyšlského gymplu. Přistály v lese u Zlína, 118 km od Litomyšle, a letěly něco přes dvě hodiny. Dan i umělá inteligence tipovali místo přistání před startem: Dan se spletl o 88 km, umělá inteligence o 107 km. Ze čtyř letů byl dvakrát blíž Dan a dvakrát AI.
-- Dva školní projekty ze sekundy (sedmá třída osmiletého gymplu): film Balónky s GPS a film Tisíc let Litomyšle ve 3D.
+- Dva školní projekty ze sekundy (druhý ročník osmiletého gymplu, odpovídá sedmé třídě základní školy): film Balónky s GPS a film Tisíc let Litomyšle ve 3D.
 - V prváku jsou všichni noví: třída vzniká až po devítce. V září 2026 odjeli hned druhý den školy na třídenní seznamovací kurz.
 - Život ve škole: na Charity Day vybrali studenti v roce 2025 za jeden den 306 322 Kč na stacionář pro dospělé s handicapem. V letech 2024, 2025 i 2026 prohráli učitelé ve volejbale s vítězem vánočního turnaje.
 - Cesty: v září 2026 ušlo 23 studentů a dvě učitelky za tři dny 56 km přes Jeseníky. Na výměnu na Tchaj-wan jelo od roku 2009 do podzimu 2026 celkem 82 studentů.
 - Planetky: po třech studentech, kteří v roce 2009 dostali s robotem na soutěži Intel ISEF první cenu za týmový projekt z elektrotechniky a strojírenství, se jmenují planetky 25613 Bubenicek, 25614 Jankral a 25615 Votroubek. Čtvrtá, 28276 Filipnaiser, nese jméno studenta, který na Intel ISEF v roce 2011 získal druhou cenu v informatice.
 - Věda: čtyři studenti z jedné třídy se v roce 2026 dostali do národního finále vědecké soutěže AMAVET. V letech 2006 až 2026 se každý rok aspoň jedna práce umístila v celostátním kole středoškolské odborné činnosti.
-- Umělá inteligence: v pokynech k ročníkové práci má škola napsáno „používat, ne zneužívat AI“.
+- Umělá inteligence: v pokynech k ročníkové práci má škola napsáno „používat, ne zneužívat AI“. Dan se s ní učí: ze školních poznámek dělá výuková videa na svém kanálu Školní Speedrun.
 - Náročnost: tempo je rychlejší než na základní škole. První ročník dokončilo ve školních letech 2023/24 až 2025/26 celkem 179 primánů a prváků a prospěli všichni.
 - Pro rodiče: 159 ze 167 absolventů z let 2024 až 2026, u kterých škola uvádí, kam šli, přijali na vysokou školu, z toho 17 na lékařské fakulty a 27 na techniku. Na čtyřleté i na osmileté studium berou po 30 lidech. V roce 2026 se hlásilo 107 deváťáků a 83 páťáků. Na školu, kterou měli na přihlášce výš, se jich dostalo 54 a 31, o místa tak nakonec soutěžilo 53 deváťáků a 52 páťáků a v obou případech jich vzali 30. Poslední přijatý deváťák měl v roce 2026 celkem 85 bodů ze 135, páťák 52 ze 130. Je to součet: až 100 bodů za dva testy, až 15 za známky a za úspěchy v soutěžích až 20 deváťákům a až 15 páťákům.
 - Termíny pro uchazeče: den otevřených dveří 20. ledna 2027, přihlášky od 1. do 22. února 2027, přijímačky po 9. třídě 12. a 13. dubna 2027 a po 5. třídě 14. a 15. dubna 2027. Aktuální termíny jsou vždy na https://www.glit.cz/pro-uchazece/
@@ -32,4 +32,4 @@
 
 - [Balónky s GPS](https://www.youtube.com/watch?v=g6YxDz-zYNs): film, 4 minuty
 - [Tisíc let Litomyšle ve 3D](https://www.youtube.com/watch?v=pqZA-8frqiw): film, 9 minut
-- [Kanál @SkolniSpeedrun](https://www.youtube.com/@SkolniSpeedrun)
+- [Kanál Školní Speedrun](https://www.youtube.com/@SkolniSpeedrun): výuková videa ze školních poznámek a oba filmy
